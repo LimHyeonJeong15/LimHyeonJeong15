@@ -1,16 +1,18 @@
-## Hi there 👋
+## 💻 Hello, I'm Hyeonjeong!
+기초부터 단단하게 쌓아가는 컴퓨터공학과 2학년입니다.
 
-<!--
-**LimHyeonJeong15/LimHyeonJeong15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📚 Learning
+- **C++ Programming**과 **디지털 논리 회로**를 통해 CS의 기초 체력을 기르고 있습니다.
 
-Here are some ideas to get you started:
+## 🎯 Goal
+- 단순히 돌아가는 코드가 아닌, **시스템의 원리를 이해하고 효율적으로 설계하는 개발자**가 되는 것입니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I'm Building
+- 전공 수업의 실습 과제들을 꼼꼼히 기록하며 **나만의 개발 로그**를 차곡차곡 쌓아가고 있습니다.
+
+## 🎨 Interests
+- 일본 애니메이션과 드라마를 즐기며, 일본어와 일본의 문화를 익히고 있습니다.
+
+## 📫 How to reach me
+- 📧 Email : hyunzze@yu.ac.kr
+- 💬 언제든 협업이나 전공 공부, 취미에 대한 이야기를 환영합니다!
